@@ -19,5 +19,5 @@ A deep learning NLP project that learns the stylistic patterns, vocabulary, and 
 ## Quickstart
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/shakespeare-char-lstm.git](https://github.com/yourusername/shakespeare-char-lstm.git)
-   cd shakespeare-char-lstm
+   git clone [https://github.com/jzzz-yy/Academic_project/blob/main/Character_level_npl_use/character_level_NLP.ipynb](https://github.com/jzzz-yy/Academic_project/blob/main/Character_level_npl_use/character_level_NLP.ipynb)
+   cd character_level_NLP
