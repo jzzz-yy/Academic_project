@@ -1,6 +1,6 @@
 # Live Crypto Market Analysis (API + SQLite + Streamlit)
 
-![Crypto Market Dashboard](preview01.png)
+![Crypto Market Dashboard](preview_of_web/preview01.png)
 
 ## Project Overview
 An end-to-end data pipeline and interactive web dashboard that ingests **live cryptocurrency market data** from the **CoinGecko Public API**, stores snapshots in a local **SQLite** database, runs analytical **SQL** queries, and visualizes market volatility, liquidity health, and All-Time High (ATH) drawdowns using **Plotly** and **Streamlit**.
